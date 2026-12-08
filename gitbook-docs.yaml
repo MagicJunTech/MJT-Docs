@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: 幻菌科技 智舟生态体系 文档
+  structure:
+    - type: space
+      key: space-1
+      title: 幻菌科技智舟生态体系 文档
+      path: mjtiaew
+      default: true
+      content:
+        directory: ./mjtdocs
