@@ -1,11 +1,11 @@
 ---
-description: "ArkClassIsland 是接入幻菌科技方舟智慧服务的 ClassIsland 插件，可在网页端远程管理教室电脑的通知、截图、课表、设置与电源。"
+description: "ArkClassIsland 是接入幻菌科技方舟智慧服务的 ClassIsland 插件，可在网页端远程管理教室电脑的通知、截图、课表、设置、插件版本与电源。"
 icon: plug
 ---
 
 # ArkClassIsland
 
-ArkClassIsland 是 [ClassIsland](https://classisland.tech/) 的第三方插件。它接入 **幻菌科技方舟智慧服务**（以下简称“方舟智慧服务”），让你可以在网页端远程管理运行 ClassIsland 的教室电脑：发送强调通知、手动截取屏幕、临时换课、查看硬件与性能、修改 ClassIsland 设置、显示文字组件，以及重启 / 关机等电源操作。
+ArkClassIsland 是 [ClassIsland](https://classisland.tech/) 的第三方插件。它接入 **幻菌科技方舟智慧服务**（以下简称“方舟智慧服务”），让你可以在网页端远程管理运行 ClassIsland 的教室电脑：发送强调通知、手动截取屏幕、临时换课、查看硬件与性能、修改 ClassIsland 设置、显示文字组件、查看并升级插件版本，以及重启 / 关机等电源操作。
 
 使用前你需要：
 
@@ -31,6 +31,8 @@ ArkClassIsland 是开源软件（GPL-3.0），代码托管于 [GitHub](https://g
 | 文字组件 | 在 ClassIsland 主界面显示一段可随时修改的文字 |
 | 指令记录 | 查看最近下发的指令与执行结果 |
 | 电源控制 | 重启 ClassIsland、重启电脑、关闭电脑 |
+| 插件版本与升级 | 设备列表 / 详情显示插件版本；低于 GitHub 最新 Release 时显示「可升级」，可一键发起远程升级 |
+| 插件设置页 | 展示连接状态、账号绑定、设备信息与连接配置；可一键打开或复制管理后台地址 |
 
 ## 文档导航
 
